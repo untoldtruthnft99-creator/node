@@ -1,4 +1,4 @@
-# pmake might add -J (private)
+BSDmakefile# pmake might add -J (private)
 FLAGS=${.MAKEFLAGS:C/\-J ([0-9]+,?)+//W}
 
 all: .DEFAULT
